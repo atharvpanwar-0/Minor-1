@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "vayu",
+    "created": "2026-12-27T02:01:33.956Z",
+    "modified": "2026-12-27T02:01:33.956Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {
+    "DESCRIPTION": "Brushed quadcopter with ESP32, MPU-6500, four MOSFET motor drivers"
+  },
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 1
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.25,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Trace 0.5 mm",
+        "priority": 0,
+        "track_width": 0.5,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Trace 0.75 mm",
+        "priority": 1,
+        "track_width": 0.75,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Trace 1 mm",
+        "priority": 2,
+        "track_width": 1,
+        "clearance": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Trace 1 mm",
+        "pattern": "BAT_POS"
+      },
+      {
+        "netclass": "Trace 0.75 mm",
+        "pattern": "M0_DRIVE"
+      },
+      {
+        "netclass": "Trace 0.75 mm",
+        "pattern": "M1_DRIVE"
+      },
+      {
+        "netclass": "Trace 0.75 mm",
+        "pattern": "M2_DRIVE"
+      },
+      {
+        "netclass": "Trace 0.75 mm",
+        "pattern": "M3_DRIVE"
+      },
+      {
+        "netclass": "Trace 1 mm",
+        "pattern": "SW_POS"
+      },
+      {
+        "netclass": "Trace 0.5 mm",
+        "pattern": "VIN"
+      }
+    ]
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "vayu.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.13,
+        "min_hole_clearance": 0.2,
+        "min_via_diameter": 0.46,
+        "min_track_width": 0.15,
+        "min_through_hole_diameter": 0.2,
+        "min_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.4
+      },
+      "defaults": {
+        "track_widths": [
+          0,
+          0.15,
+          0.25,
+          0.4,
+          0.75,
+          1
+        ],
+        "via_dimensions": [
+          {
+            "diameter": 0,
+            "drill": 0
+          },
+          {
+            "diameter": 0.6,
+            "drill": 0.3
+          }
+        ]
+      }
+    },
+    "last_opened_board": "vayu.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "e183bb51-34e7-4a9d-a7d5-25319644da51",
+      "Root"
+    ]
+  ]
+}
